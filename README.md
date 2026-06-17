@@ -1,6 +1,6 @@
 # Cornell Tech Projects
 
-Data analytics and modeling projects from Cornell Tech coursework.
+Projects based on classwork during my 1-year MBA at Cornell Tech.
 
 ## Projects
 
