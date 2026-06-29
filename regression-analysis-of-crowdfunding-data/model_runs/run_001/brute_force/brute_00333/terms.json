@@ -1,8 +1,0 @@
-{
-  "model_name": "brute_00333",
-  "terms": [
-    "WordCount",
-    "Featured",
-    "log1p_PriorCampaigns"
-  ]
-}

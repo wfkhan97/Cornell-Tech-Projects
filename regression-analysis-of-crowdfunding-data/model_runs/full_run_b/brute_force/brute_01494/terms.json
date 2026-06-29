@@ -1,9 +1,0 @@
-{
-  "model_name": "brute_01494",
-  "terms": [
-    "PictureCount",
-    "AdSpend",
-    "Featured",
-    "log1p_PictureCount"
-  ]
-}

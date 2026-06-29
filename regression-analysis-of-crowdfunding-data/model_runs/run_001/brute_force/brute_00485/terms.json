@@ -1,9 +1,0 @@
-{
-  "model_name": "brute_00485",
-  "terms": [
-    "WordCount",
-    "AdSpend",
-    "log_CampaignGoal",
-    "sq_log_CampaignGoal"
-  ]
-}

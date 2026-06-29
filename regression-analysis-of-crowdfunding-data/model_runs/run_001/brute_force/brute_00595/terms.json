@@ -1,9 +1,0 @@
-{
-  "model_name": "brute_00595",
-  "terms": [
-    "Category_Health",
-    "Category_Politics",
-    "log1p_WordCount",
-    "log1p_AdSpend"
-  ]
-}

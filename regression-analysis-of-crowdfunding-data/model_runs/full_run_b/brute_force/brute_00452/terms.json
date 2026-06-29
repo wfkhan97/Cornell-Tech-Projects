@@ -1,9 +1,0 @@
-{
-  "model_name": "brute_00452",
-  "terms": [
-    "AdSpend",
-    "log1p_PriorCampaigns",
-    "log_CampaignGoal",
-    "sq_log_CampaignGoal"
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "model_name": "brute_01481",
-  "terms": [
-    "PictureCount",
-    "AdSpend",
-    "Featured",
-    "log1p_PriorCampaigns"
-  ]
-}

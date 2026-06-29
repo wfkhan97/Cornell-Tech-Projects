@@ -1,1 +1,0 @@
-CampaignPerformance = 0.00281603 + 0.03329262*Featured + 0.14521094*Story - 0.09000994*Category_Education - 0.06769704*Category_Politics - 0.13746065*Emotion_Sadness
