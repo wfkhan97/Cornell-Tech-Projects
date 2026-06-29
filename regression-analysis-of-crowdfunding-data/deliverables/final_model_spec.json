@@ -1,0 +1,57 @@
+{
+  "target": "CampaignPerformance",
+  "excluded": [
+    "AmountRaised",
+    "No."
+  ],
+  "predictor_count": 16,
+  "terms": [
+    "Duration",
+    "PriorCampaigns",
+    "PictureCount",
+    "log1p_WordCount",
+    "WordCount_z_sq",
+    "log1p_AdSpend",
+    "Category_Health",
+    "Category_Politics",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness",
+    "Story",
+    "Story_x_Category_Health",
+    "Story_x_Category_Politics",
+    "Category_Health_x_log1p_AdSpend",
+    "Emotion_Happiness_x_log1p_AdSpend"
+  ],
+  "baselines": {
+    "Category": "Education",
+    "Emotion": "Hope"
+  },
+  "word_count_mean": 388.008,
+  "word_count_std_pop": 104.93020506984631,
+  "r_square": 0.38083684133218576,
+  "adjusted_r_square": 0.3775158186909907,
+  "standard_error": 0.11869340152277698,
+  "rmse_insample": 0.11835662577500773,
+  "max_vif": 2.133619063603406,
+  "equation": "CampaignPerformance = -0.1875644453 + 0.0001317586*Duration + 0.0026968270*PriorCampaigns + 0.0075779673*PictureCount + 0.0150800687*log1p_WordCount - 0.0038636094*WordCount_z_sq + 0.0086510952*log1p_AdSpend + 0.1064568120*Category_Health + 0.0375213345*Category_Politics - 0.0394634058*Emotion_Anger - 0.0263283651*Emotion_Happiness - 0.1517723167*Emotion_Sadness + 0.1813276718*Story - 0.0699850674*Story_x_Category_Health - 0.0827291710*Story_x_Category_Politics - 0.0056211273*Category_Health_x_log1p_AdSpend + 0.0121760639*Emotion_Happiness_x_log1p_AdSpend",
+  "coefficients": {
+    "Intercept": -0.18756444529146013,
+    "Duration": 0.0001317586075364971,
+    "PriorCampaigns": 0.0026968270244651627,
+    "PictureCount": 0.007577967306038034,
+    "log1p_WordCount": 0.015080068671304063,
+    "WordCount_z_sq": -0.0038636094268879833,
+    "log1p_AdSpend": 0.008651095214172438,
+    "Category_Health": 0.10645681195409147,
+    "Category_Politics": 0.0375213344742689,
+    "Emotion_Anger": -0.039463405808477924,
+    "Emotion_Happiness": -0.026328365093331207,
+    "Emotion_Sadness": -0.1517723166910107,
+    "Story": 0.18132767181733986,
+    "Story_x_Category_Health": -0.06998506740957114,
+    "Story_x_Category_Politics": -0.08272917098489933,
+    "Category_Health_x_log1p_AdSpend": -0.005621127301134991,
+    "Emotion_Happiness_x_log1p_AdSpend": 0.01217606387845794
+  }
+}

@@ -1,0 +1,13 @@
+Variable,Excel formula,Notes
+log1p_AdSpend,=LN(AdSpend+1),Diminishing returns to ad spend
+log1p_WordCount,=LN(WordCount+1),Diminishing returns to longer descriptions
+WordCount_z_sq,=((WordCount-388.0080000000)/104.9302050698)^2,Centered squared term using training mean and population standard deviation
+Category_Health,"=--(Category=""Health"")",Education is omitted baseline
+Category_Politics,"=--(Category=""Politics"")",Education is omitted baseline
+Emotion_Anger,"=--(Emotion=""Anger"")",Hope is omitted baseline
+Emotion_Happiness,"=--(Emotion=""Happiness"")",Hope is omitted baseline
+Emotion_Sadness,"=--(Emotion=""Sadness"")",Hope is omitted baseline
+Story_x_Category_Health,=Story*Category_Health,Story effect difference for Health
+Story_x_Category_Politics,=Story*Category_Politics,Story effect difference for Politics
+Category_Health_x_log1p_AdSpend,=Category_Health*log1p_AdSpend,Ad spend slope difference for Health
+Emotion_Happiness_x_log1p_AdSpend,=Emotion_Happiness*log1p_AdSpend,Ad spend slope difference for Happiness

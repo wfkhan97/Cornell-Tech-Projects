@@ -1,0 +1,1 @@
+CampaignPerformance = -0.0971492972 + 0.0089895120*Ln_AdSpend + 0.1460098353*Story - 0.1206969742*Emotion_Sadness + 0.0313363629*Emotion_Hope + 0.0829734303*Category_Health

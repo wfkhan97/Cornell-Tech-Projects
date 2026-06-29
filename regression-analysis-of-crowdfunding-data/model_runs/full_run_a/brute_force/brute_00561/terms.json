@@ -1,0 +1,8 @@
+{
+  "model_name": "brute_00561",
+  "terms": [
+    "PictureCount",
+    "log1p_WordCount",
+    "log1p_AdSpend"
+  ]
+}

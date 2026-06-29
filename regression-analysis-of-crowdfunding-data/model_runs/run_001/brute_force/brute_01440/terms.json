@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_01440",
+  "terms": [
+    "CampaignGoal",
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "log_CampaignGoal",
+    "sq_log_CampaignGoal"
+  ]
+}

@@ -1,0 +1,838 @@
+[
+  {
+    "run_name": "full_run_a",
+    "holdout_seed": 7001,
+    "holdout_rows": 241,
+    "modeling_rows": 2759,
+    "educated": {
+      "equation": "CampaignPerformance = -0.735139 + 0.002885*PriorCampaigns + 0.007662*PictureCount - 0.000288*WordCount + 0.386931*Story + 0.103767*Category_Health + 0.038097*Category_Politics - 0.039649*Emotion_Anger - 0.019688*Emotion_Happiness - 0.151467*Emotion_Sadness + 0.126823*log1p_WordCount + 0.009056*log1p_AdSpend - 0.034712*Story__x__log1p_WordCount - 0.070862*Story__x__Category_Health - 0.083271*Story__x__Category_Politics",
+      "terms": [
+        "PriorCampaigns",
+        "PictureCount",
+        "WordCount",
+        "Story",
+        "Category_Health",
+        "Category_Politics",
+        "Emotion_Anger",
+        "Emotion_Happiness",
+        "Emotion_Sadness",
+        "log1p_WordCount",
+        "log1p_AdSpend",
+        "Story__x__log1p_WordCount",
+        "Story__x__Category_Health",
+        "Story__x__Category_Politics"
+      ],
+      "validation_r2_mean": 0.36686075673199403,
+      "validation_rmse_mean": 0.12008156740044226,
+      "adjusted_r2_modeling": 0.3736008543603805,
+      "holdout_r2": 0.3906371596854614,
+      "holdout_rmse": 0.10943389226930239,
+      "regression_statistics": [
+        {
+          "Metric": "Multiple R",
+          "Value": 0.615404447308171
+        },
+        {
+          "Metric": "R Square",
+          "Value": 0.3787226337666755
+        },
+        {
+          "Metric": "Adjusted R Square",
+          "Value": 0.37580877007244884
+        },
+        {
+          "Metric": "Standard Error",
+          "Value": 0.11885603753380164
+        },
+        {
+          "Metric": "Observations",
+          "Value": 3000.0
+        }
+      ],
+      "anova": [
+        {
+          "Source": "Regression",
+          "df": 14,
+          "SS": 25.705293039327074,
+          "MS": 1.8360923599519339,
+          "F": 129.9726663663278,
+          "Significance F": 1.3922206030071742e-295
+        },
+        {
+          "Source": "Residual",
+          "df": 2985,
+          "SS": 42.168371609835845,
+          "MS": 0.014126757658236464,
+          "F": "",
+          "Significance F": ""
+        },
+        {
+          "Source": "Total",
+          "df": 2999,
+          "SS": 67.87366464916292,
+          "MS": "",
+          "F": "",
+          "Significance F": ""
+        }
+      ],
+      "equation_components": [
+        {
+          "Variable": "Intercept",
+          "Coefficients": -0.7351389727824758,
+          "Standard Error": 0.2034507858149215,
+          "t Stat": -3.613350372857391,
+          "P-value": 0.0003072536225421363,
+          "Lower 95%": -1.1340569386642865,
+          "Upper 95%": -0.33622100690066514,
+          "Lower 95.0%": -1.1340569386642865,
+          "Upper 95.0%": -0.33622100690066514
+        },
+        {
+          "Variable": "PriorCampaigns",
+          "Coefficients": 0.002885399234944224,
+          "Standard Error": 0.0016230971833278774,
+          "t Stat": 1.7777119352941126,
+          "P-value": 0.07555296361013109,
+          "Lower 95%": -0.0002971032273007038,
+          "Upper 95%": 0.0060679016971891524,
+          "Lower 95.0%": -0.0002971032273007038,
+          "Upper 95.0%": 0.0060679016971891524
+        },
+        {
+          "Variable": "PictureCount",
+          "Coefficients": 0.0076618010319475455,
+          "Standard Error": 0.0020698339582557374,
+          "t Stat": 3.701650077479739,
+          "P-value": 0.00021807379290317286,
+          "Lower 95%": 0.0036033554032754286,
+          "Upper 95%": 0.011720246660619663,
+          "Lower 95.0%": 0.0036033554032754286,
+          "Upper 95.0%": 0.011720246660619663
+        },
+        {
+          "Variable": "WordCount",
+          "Coefficients": -0.0002878600151785593,
+          "Standard Error": 0.00010866840081739095,
+          "t Stat": -2.648976271053131,
+          "P-value": 0.008116138791148364,
+          "Lower 95%": -0.0005009325635890532,
+          "Upper 95%": -7.47874667680654e-05,
+          "Lower 95.0%": -0.0005009325635890532,
+          "Upper 95.0%": -7.47874667680654e-05
+        },
+        {
+          "Variable": "Story",
+          "Coefficients": 0.38693126657375365,
+          "Standard Error": 0.11716285496333861,
+          "t Stat": 3.3025080064396533,
+          "P-value": 0.0009695353219612013,
+          "Lower 95%": 0.15720314047352626,
+          "Upper 95%": 0.6166593926739811,
+          "Lower 95.0%": 0.15720314047352626,
+          "Upper 95.0%": 0.6166593926739811
+        },
+        {
+          "Variable": "Category_Health",
+          "Coefficients": 0.10376685757163731,
+          "Standard Error": 0.006170641089601517,
+          "t Stat": 16.81621991376236,
+          "P-value": 0.0,
+          "Lower 95%": 0.09166771732113049,
+          "Upper 95%": 0.11586599782214413,
+          "Lower 95.0%": 0.09166771732113049,
+          "Upper 95.0%": 0.11586599782214413
+        },
+        {
+          "Variable": "Category_Politics",
+          "Coefficients": 0.038096785512456925,
+          "Standard Error": 0.005841737069947693,
+          "t Stat": 6.521482404342112,
+          "P-value": 8.145595309372311e-11,
+          "Lower 95%": 0.026642546789192246,
+          "Upper 95%": 0.04955102423572161,
+          "Lower 95.0%": 0.026642546789192246,
+          "Upper 95.0%": 0.04955102423572161
+        },
+        {
+          "Variable": "Emotion_Anger",
+          "Coefficients": -0.039648592390892905,
+          "Standard Error": 0.005903245442604055,
+          "t Stat": -6.716405878154207,
+          "P-value": 2.2214008410514907e-11,
+          "Lower 95%": -0.051223434211395545,
+          "Upper 95%": -0.028073750570390264,
+          "Lower 95.0%": -0.051223434211395545,
+          "Upper 95.0%": -0.028073750570390264
+        },
+        {
+          "Variable": "Emotion_Happiness",
+          "Coefficients": -0.019687517547807946,
+          "Standard Error": 0.00627823292279637,
+          "t Stat": -3.1358373908559902,
+          "P-value": 0.001730311752531799,
+          "Lower 95%": -0.03199761945703565,
+          "Upper 95%": -0.007377415638580241,
+          "Lower 95.0%": -0.03199761945703565,
+          "Upper 95.0%": -0.007377415638580241
+        },
+        {
+          "Variable": "Emotion_Sadness",
+          "Coefficients": -0.1514673073790069,
+          "Standard Error": 0.00583633304157967,
+          "t Stat": -25.952478431218953,
+          "P-value": 0.0,
+          "Lower 95%": -0.16291095010483905,
+          "Upper 95%": -0.14002366465317476,
+          "Lower 95.0%": -0.16291095010483905,
+          "Upper 95.0%": -0.14002366465317476
+        },
+        {
+          "Variable": "log1p_WordCount",
+          "Coefficients": 0.12682285808557311,
+          "Standard Error": 0.04123626982320142,
+          "t Stat": 3.075517223777034,
+          "P-value": 0.002120408857645417,
+          "Lower 95%": 0.04596846957812635,
+          "Upper 95%": 0.2076772465930199,
+          "Lower 95.0%": 0.04596846957812635,
+          "Upper 95.0%": 0.2076772465930199
+        },
+        {
+          "Variable": "log1p_AdSpend",
+          "Coefficients": 0.009056348023863625,
+          "Standard Error": 0.0015768804580197555,
+          "t Stat": 5.7432051857859765,
+          "P-value": 1.0224955104831679e-08,
+          "Lower 95%": 0.005964465423202354,
+          "Upper 95%": 0.012148230624524897,
+          "Lower 95.0%": 0.005964465423202354,
+          "Upper 95.0%": 0.012148230624524897
+        },
+        {
+          "Variable": "Story__x__log1p_WordCount",
+          "Coefficients": -0.03471230909884699,
+          "Standard Error": 0.01974417007097582,
+          "t Stat": -1.758104239077363,
+          "P-value": 0.07883225017995565,
+          "Lower 95%": -0.07342586889754565,
+          "Upper 95%": 0.004001250699851681,
+          "Lower 95.0%": -0.07342586889754565,
+          "Upper 95.0%": 0.004001250699851681
+        },
+        {
+          "Variable": "Story__x__Category_Health",
+          "Coefficients": -0.07086227298224379,
+          "Standard Error": 0.013860297585615203,
+          "t Stat": -5.11260833647523,
+          "P-value": 3.3778897390313034e-07,
+          "Lower 95%": -0.09803897666133408,
+          "Upper 95%": -0.043685569303153496,
+          "Lower 95.0%": -0.09803897666133408,
+          "Upper 95.0%": -0.043685569303153496
+        },
+        {
+          "Variable": "Story__x__Category_Politics",
+          "Coefficients": -0.08327137168431226,
+          "Standard Error": 0.012714640586889528,
+          "t Stat": -6.54925092968621,
+          "P-value": 6.783884565209064e-11,
+          "Lower 95%": -0.10820171805542114,
+          "Upper 95%": -0.058341025313203364,
+          "Lower 95.0%": -0.10820171805542114,
+          "Upper 95.0%": -0.058341025313203364
+        }
+      ]
+    },
+    "brute_force": {
+      "equation": "CampaignPerformance = -0.080873 + 0.183821*Story + 0.103496*Category_Health + 0.038273*Category_Politics - 0.039188*Emotion_Anger - 0.019931*Emotion_Happiness - 0.151500*Emotion_Sadness + 0.008919*log1p_AdSpend - 0.067952*Story__x__Category_Health - 0.081907*Story__x__Category_Politics",
+      "terms": [
+        "Story",
+        "Category_Health",
+        "Category_Politics",
+        "Emotion_Anger",
+        "Emotion_Happiness",
+        "Emotion_Sadness",
+        "log1p_AdSpend",
+        "Story__x__Category_Health",
+        "Story__x__Category_Politics"
+      ],
+      "validation_r2_mean": 0.3638783809440102,
+      "validation_rmse_mean": 0.1203648262626545,
+      "adjusted_r2_modeling": 0.3685234197785021,
+      "holdout_r2": 0.38648284578213676,
+      "holdout_rmse": 0.10980628987525165,
+      "regression_statistics": [
+        {
+          "Metric": "Multiple R",
+          "Value": 0.6103829189392226
+        },
+        {
+          "Metric": "R Square",
+          "Value": 0.3725673077327656
+        },
+        {
+          "Metric": "Adjusted R Square",
+          "Value": 0.37067871434467015
+        },
+        {
+          "Metric": "Standard Error",
+          "Value": 0.11934346059551096
+        },
+        {
+          "Metric": "Observations",
+          "Value": 3000.0
+        }
+      ],
+      "anova": [
+        {
+          "Source": "Regression",
+          "df": 9,
+          "SS": 25.28750850429521,
+          "MS": 2.8097231671439125,
+          "F": 197.27237746421397,
+          "Significance F": 8.160085125152426e-295
+        },
+        {
+          "Source": "Residual",
+          "df": 2990,
+          "SS": 42.58615614486771,
+          "MS": 0.014242861586912276,
+          "F": "",
+          "Significance F": ""
+        },
+        {
+          "Source": "Total",
+          "df": 2999,
+          "SS": 67.87366464916292,
+          "MS": "",
+          "F": "",
+          "Significance F": ""
+        }
+      ],
+      "equation_components": [
+        {
+          "Variable": "Intercept",
+          "Coefficients": -0.08087269474861879,
+          "Standard Error": 0.004293135742281471,
+          "t Stat": -18.83767474485705,
+          "P-value": 0.0,
+          "Lower 95%": -0.08929049372144136,
+          "Upper 95%": -0.07245489577579621,
+          "Lower 95.0%": -0.08929049372144136,
+          "Upper 95.0%": -0.07245489577579621
+        },
+        {
+          "Variable": "Story",
+          "Coefficients": 0.18382094366240453,
+          "Standard Error": 0.0076776633505135665,
+          "t Stat": 23.942303181359023,
+          "P-value": 0.0,
+          "Lower 95%": 0.16876690611378387,
+          "Upper 95%": 0.1988749812110252,
+          "Lower 95.0%": 0.16876690611378387,
+          "Upper 95.0%": 0.1988749812110252
+        },
+        {
+          "Variable": "Category_Health",
+          "Coefficients": 0.10349640562037793,
+          "Standard Error": 0.006194129850067815,
+          "t Stat": 16.708788502269584,
+          "P-value": 0.0,
+          "Lower 95%": 0.09135121780907392,
+          "Upper 95%": 0.11564159343168194,
+          "Lower 95.0%": 0.09135121780907392,
+          "Upper 95.0%": 0.11564159343168194
+        },
+        {
+          "Variable": "Category_Politics",
+          "Coefficients": 0.038272852689773866,
+          "Standard Error": 0.005863075145272931,
+          "t Stat": 6.527777956356422,
+          "P-value": 7.813127922418062e-11,
+          "Lower 95%": 0.026776782940711577,
+          "Upper 95%": 0.049768922438836155,
+          "Lower 95.0%": 0.026776782940711577,
+          "Upper 95.0%": 0.049768922438836155
+        },
+        {
+          "Variable": "Emotion_Anger",
+          "Coefficients": -0.039187713955713833,
+          "Standard Error": 0.005924107298096348,
+          "t Stat": -6.614956816920992,
+          "P-value": 4.386602192596456e-11,
+          "Lower 95%": -0.05080345296850014,
+          "Upper 95%": -0.027571974942927527,
+          "Lower 95.0%": -0.05080345296850014,
+          "Upper 95.0%": -0.027571974942927527
+        },
+        {
+          "Variable": "Emotion_Happiness",
+          "Coefficients": -0.019930805857190696,
+          "Standard Error": 0.006298807532972558,
+          "t Stat": -3.1642189022062204,
+          "P-value": 0.0015706096737844177,
+          "Lower 95%": -0.03228124124148776,
+          "Upper 95%": -0.00758037047289363,
+          "Lower 95.0%": -0.03228124124148776,
+          "Upper 95.0%": -0.00758037047289363
+        },
+        {
+          "Variable": "Emotion_Sadness",
+          "Coefficients": -0.15150034488529462,
+          "Standard Error": 0.005859296152385865,
+          "t Stat": -25.856406801285292,
+          "P-value": 0.0,
+          "Lower 95%": -0.16298900494494742,
+          "Upper 95%": -0.14001168482564183,
+          "Lower 95.0%": -0.16298900494494742,
+          "Upper 95.0%": -0.14001168482564183
+        },
+        {
+          "Variable": "log1p_AdSpend",
+          "Coefficients": 0.008918821394592722,
+          "Standard Error": 0.0015817687505793657,
+          "t Stat": 5.638511565818936,
+          "P-value": 1.8751853181342426e-08,
+          "Lower 95%": 0.005817356133959258,
+          "Upper 95%": 0.012020286655226186,
+          "Lower 95.0%": 0.005817356133959258,
+          "Upper 95.0%": 0.012020286655226186
+        },
+        {
+          "Variable": "Story__x__Category_Health",
+          "Coefficients": -0.06795178502916369,
+          "Standard Error": 0.013896774047964527,
+          "t Stat": -4.8897524558310455,
+          "P-value": 1.062949922969736e-06,
+          "Lower 95%": -0.09519999177799975,
+          "Upper 95%": -0.040703578280327626,
+          "Lower 95.0%": -0.09519999177799975,
+          "Upper 95.0%": -0.040703578280327626
+        },
+        {
+          "Variable": "Story__x__Category_Politics",
+          "Coefficients": -0.08190662421639389,
+          "Standard Error": 0.012755724350296885,
+          "t Stat": -6.421166055888276,
+          "P-value": 1.567475038655175e-10,
+          "Lower 95%": -0.10691750898205366,
+          "Upper 95%": -0.05689573945073412,
+          "Lower 95.0%": -0.10691750898205366,
+          "Upper 95.0%": -0.05689573945073412
+        }
+      ]
+    }
+  },
+  {
+    "run_name": "full_run_b",
+    "holdout_seed": 7002,
+    "holdout_rows": 125,
+    "modeling_rows": 2875,
+    "educated": {
+      "equation": "CampaignPerformance = -0.214017 + 0.002970*PriorCampaigns + 0.007603*PictureCount + 0.381707*Story + 0.103470*Category_Health + 0.037766*Category_Politics - 0.039540*Emotion_Anger - 0.019817*Emotion_Happiness - 0.151575*Emotion_Sadness + 0.020047*log1p_WordCount + 0.009055*log1p_AdSpend - 0.033915*Story__x__log1p_WordCount - 0.069465*Story__x__Category_Health - 0.082030*Story__x__Category_Politics",
+      "terms": [
+        "PriorCampaigns",
+        "PictureCount",
+        "Story",
+        "Category_Health",
+        "Category_Politics",
+        "Emotion_Anger",
+        "Emotion_Happiness",
+        "Emotion_Sadness",
+        "log1p_WordCount",
+        "log1p_AdSpend",
+        "Story__x__log1p_WordCount",
+        "Story__x__Category_Health",
+        "Story__x__Category_Politics"
+      ],
+      "validation_r2_mean": 0.3704800131727953,
+      "validation_rmse_mean": 0.11907933016136527,
+      "adjusted_r2_modeling": 0.37492155761929535,
+      "holdout_r2": 0.3639366900395796,
+      "holdout_rmse": 0.12157657646731962,
+      "regression_statistics": [
+        {
+          "Metric": "Multiple R",
+          "Value": 0.6142166946503663
+        },
+        {
+          "Metric": "R Square",
+          "Value": 0.37726214798722135
+        },
+        {
+          "Metric": "Adjusted R Square",
+          "Value": 0.37455096510839814
+        },
+        {
+          "Metric": "Standard Error",
+          "Value": 0.11897573040162404
+        },
+        {
+          "Metric": "Observations",
+          "Value": 3000.0
+        }
+      ],
+      "anova": [
+        {
+          "Source": "Regression",
+          "df": 13,
+          "SS": 25.606164517307533,
+          "MS": 1.9697049628698102,
+          "F": 139.15038743198735,
+          "Significance F": 3.7604844696533636e-295
+        },
+        {
+          "Source": "Residual",
+          "df": 2986,
+          "SS": 42.267500131855385,
+          "MS": 0.014155224424599927,
+          "F": "",
+          "Significance F": ""
+        },
+        {
+          "Source": "Total",
+          "df": 2999,
+          "SS": 67.87366464916292,
+          "MS": "",
+          "F": "",
+          "Significance F": ""
+        }
+      ],
+      "equation_components": [
+        {
+          "Variable": "Intercept",
+          "Coefficients": -0.21401662935910598,
+          "Standard Error": 0.05192831774336316,
+          "t Stat": -4.1213857613644524,
+          "P-value": 3.868467795276054e-05,
+          "Lower 95%": -0.315835533566174,
+          "Upper 95%": -0.11219772515203795,
+          "Lower 95.0%": -0.315835533566174,
+          "Upper 95.0%": -0.11219772515203795
+        },
+        {
+          "Variable": "PriorCampaigns",
+          "Coefficients": 0.0029698282037314617,
+          "Standard Error": 0.0016244184292347472,
+          "t Stat": 1.8282408955003842,
+          "P-value": 0.06761312367137395,
+          "Lower 95%": -0.0002152644706713714,
+          "Upper 95%": 0.006154920878134295,
+          "Lower 95.0%": -0.0002152644706713714,
+          "Upper 95.0%": 0.006154920878134295
+        },
+        {
+          "Variable": "PictureCount",
+          "Coefficients": 0.0076029699631889,
+          "Standard Error": 0.002071799092489101,
+          "t Stat": 3.6697428774594836,
+          "P-value": 0.00024704060771374436,
+          "Lower 95%": 0.0035406717316734167,
+          "Upper 95%": 0.011665268194704384,
+          "Lower 95.0%": 0.0035406717316734167,
+          "Upper 95.0%": 0.011665268194704384
+        },
+        {
+          "Variable": "Story",
+          "Coefficients": 0.3817067365818029,
+          "Standard Error": 0.1172642244395118,
+          "t Stat": 3.2550996555534972,
+          "P-value": 0.0011461805538843794,
+          "Lower 95%": 0.15177988060063127,
+          "Upper 95%": 0.6116335925629744,
+          "Lower 95.0%": 0.15177988060063127,
+          "Upper 95.0%": 0.6116335925629744
+        },
+        {
+          "Variable": "Category_Health",
+          "Coefficients": 0.10347027606641117,
+          "Standard Error": 0.006175838355156153,
+          "t Stat": 16.75404538074167,
+          "P-value": 0.0,
+          "Lower 95%": 0.09136094687555078,
+          "Upper 95%": 0.11557960525727155,
+          "Lower 95.0%": 0.09136094687555078,
+          "Upper 95.0%": 0.11557960525727155
+        },
+        {
+          "Variable": "Category_Politics",
+          "Coefficients": 0.03776643180418705,
+          "Standard Error": 0.005846287284653367,
+          "t Stat": 6.459900098191337,
+          "P-value": 1.2188894338294176e-10,
+          "Lower 95%": 0.026303272763584393,
+          "Upper 95%": 0.049229590844789714,
+          "Lower 95.0%": 0.026303272763584393,
+          "Upper 95.0%": 0.049229590844789714
+        },
+        {
+          "Variable": "Emotion_Anger",
+          "Coefficients": -0.03953998610897042,
+          "Standard Error": 0.00590904773122793,
+          "t Stat": -6.691431159036147,
+          "P-value": 2.6288526910889232e-11,
+          "Lower 95%": -0.0511262032453379,
+          "Upper 95%": -0.027953768972602946,
+          "Lower 95.0%": -0.0511262032453379,
+          "Upper 95.0%": -0.027953768972602946
+        },
+        {
+          "Variable": "Emotion_Happiness",
+          "Coefficients": -0.019816626577440242,
+          "Standard Error": 0.006284365979235178,
+          "t Stat": -3.15332153520632,
+          "P-value": 0.001630261895506413,
+          "Lower 95%": -0.03213875225854194,
+          "Upper 95%": -0.007494500896338548,
+          "Lower 95.0%": -0.03213875225854194,
+          "Upper 95.0%": -0.007494500896338548
+        },
+        {
+          "Variable": "Emotion_Sadness",
+          "Coefficients": -0.1515751861676976,
+          "Standard Error": 0.005842068237458818,
+          "t Stat": -25.945466572233972,
+          "P-value": 0.0,
+          "Lower 95%": -0.16303007267453035,
+          "Upper 95%": -0.14012029966086487,
+          "Lower 95.0%": -0.16303007267453035,
+          "Upper 95.0%": -0.14012029966086487
+        },
+        {
+          "Variable": "log1p_WordCount",
+          "Coefficients": 0.02004715749991197,
+          "Standard Error": 0.008707714281543051,
+          "t Stat": 2.3022295922598315,
+          "P-value": 0.021390709327954394,
+          "Lower 95%": 0.0029734303925425844,
+          "Upper 95%": 0.03712088460728136,
+          "Lower 95.0%": 0.0029734303925425844,
+          "Upper 95.0%": 0.03712088460728136
+        },
+        {
+          "Variable": "log1p_AdSpend",
+          "Coefficients": 0.009054619561983033,
+          "Standard Error": 0.0015784683056915302,
+          "t Stat": 5.736332829322275,
+          "P-value": 1.0643351311401261e-08,
+          "Lower 95%": 0.005959623995105847,
+          "Upper 95%": 0.012149615128860218,
+          "Lower 95.0%": 0.005959623995105847,
+          "Upper 95.0%": 0.012149615128860218
+        },
+        {
+          "Variable": "Story__x__log1p_WordCount",
+          "Coefficients": -0.03391536245575088,
+          "Standard Error": 0.01976175871293832,
+          "t Stat": -1.7162117475680938,
+          "P-value": 0.08622701462760163,
+          "Lower 95%": -0.07266340407920638,
+          "Upper 95%": 0.004832679167704627,
+          "Lower 95.0%": -0.07266340407920638,
+          "Upper 95.0%": 0.004832679167704627
+        },
+        {
+          "Variable": "Story__x__Category_Health",
+          "Coefficients": -0.06946489543726946,
+          "Standard Error": 0.01386420321849152,
+          "t Stat": -5.010377757924087,
+          "P-value": 5.748622653456437e-07,
+          "Lower 95%": -0.09664925342836442,
+          "Upper 95%": -0.04228053744617449,
+          "Lower 95.0%": -0.09664925342836442,
+          "Upper 95.0%": -0.04228053744617449
+        },
+        {
+          "Variable": "Story__x__Category_Politics",
+          "Coefficients": -0.08203016387762901,
+          "Standard Error": 0.01271879938047369,
+          "t Stat": -6.449521014032532,
+          "P-value": 1.304121255429891e-10,
+          "Lower 95%": -0.10696866125298217,
+          "Upper 95%": -0.05709166650227586,
+          "Lower 95.0%": -0.10696866125298217,
+          "Upper 95.0%": -0.05709166650227586
+        }
+      ]
+    },
+    "brute_force": {
+      "equation": "CampaignPerformance = -0.080873 + 0.183821*Story + 0.103496*Category_Health + 0.038273*Category_Politics - 0.039188*Emotion_Anger - 0.019931*Emotion_Happiness - 0.151500*Emotion_Sadness + 0.008919*log1p_AdSpend - 0.067952*Story__x__Category_Health - 0.081907*Story__x__Category_Politics",
+      "terms": [
+        "Story",
+        "Category_Health",
+        "Category_Politics",
+        "Emotion_Anger",
+        "Emotion_Happiness",
+        "Emotion_Sadness",
+        "log1p_AdSpend",
+        "Story__x__Category_Health",
+        "Story__x__Category_Politics"
+      ],
+      "validation_r2_mean": 0.3676250240421388,
+      "validation_rmse_mean": 0.1193453263860843,
+      "adjusted_r2_modeling": 0.3710929966630167,
+      "holdout_r2": 0.3598203417108353,
+      "holdout_rmse": 0.12196933962328729,
+      "regression_statistics": [
+        {
+          "Metric": "Multiple R",
+          "Value": 0.6103829189392226
+        },
+        {
+          "Metric": "R Square",
+          "Value": 0.3725673077327656
+        },
+        {
+          "Metric": "Adjusted R Square",
+          "Value": 0.37067871434467015
+        },
+        {
+          "Metric": "Standard Error",
+          "Value": 0.11934346059551096
+        },
+        {
+          "Metric": "Observations",
+          "Value": 3000.0
+        }
+      ],
+      "anova": [
+        {
+          "Source": "Regression",
+          "df": 9,
+          "SS": 25.28750850429521,
+          "MS": 2.8097231671439125,
+          "F": 197.27237746421397,
+          "Significance F": 8.160085125152426e-295
+        },
+        {
+          "Source": "Residual",
+          "df": 2990,
+          "SS": 42.58615614486771,
+          "MS": 0.014242861586912276,
+          "F": "",
+          "Significance F": ""
+        },
+        {
+          "Source": "Total",
+          "df": 2999,
+          "SS": 67.87366464916292,
+          "MS": "",
+          "F": "",
+          "Significance F": ""
+        }
+      ],
+      "equation_components": [
+        {
+          "Variable": "Intercept",
+          "Coefficients": -0.08087269474861879,
+          "Standard Error": 0.004293135742281471,
+          "t Stat": -18.83767474485705,
+          "P-value": 0.0,
+          "Lower 95%": -0.08929049372144136,
+          "Upper 95%": -0.07245489577579621,
+          "Lower 95.0%": -0.08929049372144136,
+          "Upper 95.0%": -0.07245489577579621
+        },
+        {
+          "Variable": "Story",
+          "Coefficients": 0.18382094366240453,
+          "Standard Error": 0.0076776633505135665,
+          "t Stat": 23.942303181359023,
+          "P-value": 0.0,
+          "Lower 95%": 0.16876690611378387,
+          "Upper 95%": 0.1988749812110252,
+          "Lower 95.0%": 0.16876690611378387,
+          "Upper 95.0%": 0.1988749812110252
+        },
+        {
+          "Variable": "Category_Health",
+          "Coefficients": 0.10349640562037793,
+          "Standard Error": 0.006194129850067815,
+          "t Stat": 16.708788502269584,
+          "P-value": 0.0,
+          "Lower 95%": 0.09135121780907392,
+          "Upper 95%": 0.11564159343168194,
+          "Lower 95.0%": 0.09135121780907392,
+          "Upper 95.0%": 0.11564159343168194
+        },
+        {
+          "Variable": "Category_Politics",
+          "Coefficients": 0.038272852689773866,
+          "Standard Error": 0.005863075145272931,
+          "t Stat": 6.527777956356422,
+          "P-value": 7.813127922418062e-11,
+          "Lower 95%": 0.026776782940711577,
+          "Upper 95%": 0.049768922438836155,
+          "Lower 95.0%": 0.026776782940711577,
+          "Upper 95.0%": 0.049768922438836155
+        },
+        {
+          "Variable": "Emotion_Anger",
+          "Coefficients": -0.039187713955713833,
+          "Standard Error": 0.005924107298096348,
+          "t Stat": -6.614956816920992,
+          "P-value": 4.386602192596456e-11,
+          "Lower 95%": -0.05080345296850014,
+          "Upper 95%": -0.027571974942927527,
+          "Lower 95.0%": -0.05080345296850014,
+          "Upper 95.0%": -0.027571974942927527
+        },
+        {
+          "Variable": "Emotion_Happiness",
+          "Coefficients": -0.019930805857190696,
+          "Standard Error": 0.006298807532972558,
+          "t Stat": -3.1642189022062204,
+          "P-value": 0.0015706096737844177,
+          "Lower 95%": -0.03228124124148776,
+          "Upper 95%": -0.00758037047289363,
+          "Lower 95.0%": -0.03228124124148776,
+          "Upper 95.0%": -0.00758037047289363
+        },
+        {
+          "Variable": "Emotion_Sadness",
+          "Coefficients": -0.15150034488529462,
+          "Standard Error": 0.005859296152385865,
+          "t Stat": -25.856406801285292,
+          "P-value": 0.0,
+          "Lower 95%": -0.16298900494494742,
+          "Upper 95%": -0.14001168482564183,
+          "Lower 95.0%": -0.16298900494494742,
+          "Upper 95.0%": -0.14001168482564183
+        },
+        {
+          "Variable": "log1p_AdSpend",
+          "Coefficients": 0.008918821394592722,
+          "Standard Error": 0.0015817687505793657,
+          "t Stat": 5.638511565818936,
+          "P-value": 1.8751853181342426e-08,
+          "Lower 95%": 0.005817356133959258,
+          "Upper 95%": 0.012020286655226186,
+          "Lower 95.0%": 0.005817356133959258,
+          "Upper 95.0%": 0.012020286655226186
+        },
+        {
+          "Variable": "Story__x__Category_Health",
+          "Coefficients": -0.06795178502916369,
+          "Standard Error": 0.013896774047964527,
+          "t Stat": -4.8897524558310455,
+          "P-value": 1.062949922969736e-06,
+          "Lower 95%": -0.09519999177799975,
+          "Upper 95%": -0.040703578280327626,
+          "Lower 95.0%": -0.09519999177799975,
+          "Upper 95.0%": -0.040703578280327626
+        },
+        {
+          "Variable": "Story__x__Category_Politics",
+          "Coefficients": -0.08190662421639389,
+          "Standard Error": 0.012755724350296885,
+          "t Stat": -6.421166055888276,
+          "P-value": 1.567475038655175e-10,
+          "Lower 95%": -0.10691750898205366,
+          "Upper 95%": -0.05689573945073412,
+          "Lower 95.0%": -0.10691750898205366,
+          "Upper 95.0%": -0.05689573945073412
+        }
+      ]
+    }
+  }
+]

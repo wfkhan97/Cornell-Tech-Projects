@@ -1,0 +1,14 @@
+{
+  "model_name": "brute_00579",
+  "terms": [
+    "Story",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness",
+    "log1p_PictureCount",
+    "log1p_AdSpend",
+    "Story__x__Emotion_Anger",
+    "Story__x__Emotion_Happiness",
+    "Story__x__Emotion_Sadness"
+  ]
+}

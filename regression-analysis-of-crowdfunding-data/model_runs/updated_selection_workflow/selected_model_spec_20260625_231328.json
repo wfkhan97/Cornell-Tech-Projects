@@ -1,0 +1,36 @@
+{
+  "run_timestamp": "20260625_231328",
+  "train_file": "/Users/WK/Documents/team_assign_2_data_analytics/CrowdfundingTrain.csv",
+  "test_file": "/Users/WK/Documents/team_assign_2_data_analytics/CrowdfundingTest.csv",
+  "holdout_size": 229,
+  "validation_fraction": 0.2,
+  "max_terms": 16,
+  "winning_candidate": "forward_backward_intersection",
+  "winning_features": [
+    "Story",
+    "Emotion_Sadness",
+    "Category_Education",
+    "Category_Politics",
+    "Ln_AdSpend",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "PictureCount",
+    "PriorCampaigns",
+    "Ln_CampaignGoal"
+  ],
+  "equation": "CampaignPerformance = 0.01947167 + 0.14266256*Story - 0.15175432*Emotion_Sadness - 0.08972128*Category_Education - 0.06907414*Category_Politics + 0.00883859*Ln_AdSpend - 0.03922860*Emotion_Anger - 0.02085631*Emotion_Happiness + 0.00744592*PictureCount + 0.00265439*PriorCampaigns - 0.00209750*Ln_CampaignGoal",
+  "final_warnings": [],
+  "coefficients": {
+    "Intercept": 0.019471673275917305,
+    "Story": 0.142662558613478,
+    "Emotion_Sadness": -0.1517543229210376,
+    "Category_Education": -0.08972127739033146,
+    "Category_Politics": -0.06907414130897835,
+    "Ln_AdSpend": 0.008838591983394248,
+    "Emotion_Anger": -0.03922859907482475,
+    "Emotion_Happiness": -0.020856308549646922,
+    "PictureCount": 0.007445922535846642,
+    "PriorCampaigns": 0.0026543887187906543,
+    "Ln_CampaignGoal": -0.0020975011044651096
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_01120",
+  "terms": [
+    "AdSpend",
+    "Story",
+    "log1p_AdSpend",
+    "log_CampaignGoal",
+    "sq_log_CampaignGoal"
+  ]
+}

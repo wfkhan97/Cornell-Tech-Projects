@@ -1,0 +1,9 @@
+{
+  "model_name": "brute_01071",
+  "terms": [
+    "PictureCount",
+    "Featured",
+    "Story",
+    "log1p_WordCount"
+  ]
+}

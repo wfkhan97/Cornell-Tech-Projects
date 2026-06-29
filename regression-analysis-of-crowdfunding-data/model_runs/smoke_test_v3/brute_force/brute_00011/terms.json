@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_00011",
+  "terms": [
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "Emotion_Sadness",
+    "Story__x__Category_Health",
+    "Story__x__Category_Politics"
+  ]
+}

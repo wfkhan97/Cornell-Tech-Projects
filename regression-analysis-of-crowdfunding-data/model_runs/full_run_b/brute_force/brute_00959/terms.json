@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_00959",
+  "terms": [
+    "Category_Health",
+    "Category_Politics",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness",
+    "log1p_WordCount"
+  ]
+}

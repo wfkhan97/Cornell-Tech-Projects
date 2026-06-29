@@ -1,0 +1,1 @@
+CampaignPerformance = -0.02576936 + 0.00014310*Duration + 0.00270723*PriorCampaigns + 0.00753885*PictureCount + 0.00002035*WordCount + 0.03680389*Featured + 0.15154680*Story - 0.08915950*Category_Education - 0.06763071*Category_Politics - 0.00908871*Emotion_Happiness - 0.14213278*Emotion_Sadness - 0.03835283*Story_Anger - 0.00824698*Story_Happiness

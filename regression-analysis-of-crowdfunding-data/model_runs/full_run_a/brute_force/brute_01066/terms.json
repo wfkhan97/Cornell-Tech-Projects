@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_01066",
+  "terms": [
+    "Featured",
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "log1p_PriorCampaigns"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "brute_00090",
+  "terms": [
+    "PriorCampaigns",
+    "log_CampaignGoal",
+    "sq_log_CampaignGoal"
+  ]
+}

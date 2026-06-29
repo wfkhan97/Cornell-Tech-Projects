@@ -1,0 +1,1 @@
+CampaignPerformance = -0.2562669779 + 0.0001380779*Duration + 0.0026573501*PriorCampaigns + 0.0074668012*PictureCount + 0.0000247056*WordCount + 0.0094484811*Ln_AdSpend + 0.1427243548*Story + 0.1123809537*Emotion_Anger + 0.1311211482*Emotion_Happiness + 0.1518474487*Emotion_Hope + 0.0202712463*Category_Politics + 0.0894905427*Category_Health

@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_00640",
+  "terms": [
+    "PriorCampaigns",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness",
+    "log1p_PriorCampaigns"
+  ]
+}

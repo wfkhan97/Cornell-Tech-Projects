@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_00917",
+  "terms": [
+    "WordCount",
+    "CampaignGoal",
+    "log_CampaignGoal",
+    "sq_CampaignGoal",
+    "sq_log_CampaignGoal"
+  ]
+}

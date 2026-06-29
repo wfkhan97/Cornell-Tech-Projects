@@ -1,0 +1,2 @@
+run_timestamp,metric,term_count,terms,search_validation_r2,search_holdout_r2,full_train_r2,full_train_adjusted_r2,full_train_condition_number,full_train_max_vif,evaluated_models,elapsed_seconds
+20260625_232410,validation_r2,5,"Featured, Story, Category_Education, Category_Politics, Emotion_Sadness",0.3395798766831639,0.2971530038520701,0.35200572641875727,0.3509235716532575,2.0600961822610557,1.6175977945199747,8568,5.909

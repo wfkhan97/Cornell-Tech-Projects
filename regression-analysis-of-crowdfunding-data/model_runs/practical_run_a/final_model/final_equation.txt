@@ -1,0 +1,1 @@
+CampaignPerformance = -0.076767 + 0.183859*Story + 0.103846*Category_Health + 0.039102*Category_Politics - 0.038527*Emotion_Anger - 0.019480*Emotion_Happiness - 0.151151*Emotion_Sadness - 0.067860*Story__x__Category_Health - 0.080683*Story__x__Category_Politics

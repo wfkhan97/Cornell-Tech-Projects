@@ -1,0 +1,12 @@
+{
+  "model_name": "brute_01443",
+  "terms": [
+    "CampaignGoal",
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness"
+  ]
+}

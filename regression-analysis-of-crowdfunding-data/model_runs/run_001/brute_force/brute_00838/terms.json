@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_00838",
+  "terms": [
+    "PictureCount",
+    "Story",
+    "log1p_WordCount",
+    "log_CampaignGoal",
+    "sq_log_CampaignGoal",
+    "Story__x__log1p_WordCount"
+  ]
+}

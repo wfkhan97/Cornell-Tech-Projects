@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_00912",
+  "terms": [
+    "WordCount",
+    "CampaignGoal",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness"
+  ]
+}

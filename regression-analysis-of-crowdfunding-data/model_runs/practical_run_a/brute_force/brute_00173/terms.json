@@ -1,0 +1,10 @@
+{
+  "model_name": "brute_00173",
+  "terms": [
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "log1p_WordCount",
+    "Story__x__log1p_WordCount"
+  ]
+}

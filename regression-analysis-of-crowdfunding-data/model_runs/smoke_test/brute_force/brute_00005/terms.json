@@ -1,0 +1,8 @@
+{
+  "model_name": "brute_00005",
+  "terms": [
+    "Story",
+    "Emotion_Sadness",
+    "Story__x__Emotion_Sadness"
+  ]
+}

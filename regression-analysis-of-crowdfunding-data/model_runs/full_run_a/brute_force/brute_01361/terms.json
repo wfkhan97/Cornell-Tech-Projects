@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_01361",
+  "terms": [
+    "PictureCount",
+    "WordCount",
+    "Story",
+    "Emotion_Anger",
+    "Emotion_Happiness",
+    "Emotion_Sadness"
+  ]
+}

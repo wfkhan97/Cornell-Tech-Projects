@@ -1,0 +1,11 @@
+{
+  "model_name": "brute_01339",
+  "terms": [
+    "CampaignGoal",
+    "Story",
+    "log1p_PriorCampaigns",
+    "log_CampaignGoal",
+    "sq_CampaignGoal",
+    "sq_log_CampaignGoal"
+  ]
+}

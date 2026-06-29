@@ -1,0 +1,13 @@
+{
+  "model_name": "brute_01168",
+  "terms": [
+    "WordCount",
+    "AdSpend",
+    "Story",
+    "Category_Health",
+    "Category_Politics",
+    "log_CampaignGoal",
+    "Category_Health__x__log_CampaignGoal",
+    "Category_Politics__x__log_CampaignGoal"
+  ]
+}
